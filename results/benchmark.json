@@ -1,0 +1,122 @@
+{
+  "version": "0.1.0",
+  "source": "88e00251c59eb6fe657b09f00452d53dca1ade99ff9a8ac64a8acab1e2ececa1",
+  "machine": {
+    "system": "Windows",
+    "os_release": "10",
+    "python": "3.9.13",
+    "logical_processors": 12,
+    "cpu": "Intel(R) Core(TM) i7-10810U CPU @ 1.10GHz",
+    "model": "Latitude 5410",
+    "physical_ram_bytes": 16760946688
+  },
+  "ticks": 256,
+  "population": 12,
+  "config": {
+    "seed": 17,
+    "worlds": [
+      {
+        "id": "Cayley",
+        "kind": "algebraic",
+        "size": 8,
+        "law": 0,
+        "entities": [
+          "fsm",
+          "random",
+          "table",
+          "latent"
+        ],
+        "depth": 3,
+        "adaptive": true,
+        "policy": "random",
+        "stock": 40,
+        "energy": 32,
+        "recharge": 3,
+        "noise": 0
+      },
+      {
+        "id": "Nexus",
+        "kind": "relational",
+        "size": 8,
+        "law": 2,
+        "entities": [
+          "fsm",
+          "random",
+          "table",
+          "latent"
+        ],
+        "depth": 3,
+        "adaptive": true,
+        "policy": "random",
+        "stock": 40,
+        "energy": 32,
+        "recharge": 3,
+        "noise": 0
+      },
+      {
+        "id": "Lattice",
+        "kind": "cellular",
+        "size": 8,
+        "law": 110,
+        "entities": [
+          "fsm",
+          "random",
+          "table",
+          "latent"
+        ],
+        "depth": 3,
+        "adaptive": true,
+        "policy": "random",
+        "stock": 40,
+        "energy": 32,
+        "recharge": 3,
+        "noise": 0
+      }
+    ],
+    "channels": [
+      {
+        "source": "Cayley",
+        "target": "Nexus",
+        "kind": "information",
+        "period": 3
+      },
+      {
+        "source": "Nexus",
+        "target": "Lattice",
+        "kind": "resource",
+        "period": 5
+      },
+      {
+        "source": "Lattice",
+        "target": "Cayley",
+        "kind": "information",
+        "period": 7
+      }
+    ],
+    "evolution": {
+      "mode": "quality_diversity",
+      "interval": 32,
+      "inherit": false
+    }
+  },
+  "warmup": 16,
+  "engine_seconds": [
+    0.26796200000000003,
+    0.2884883,
+    0.2738317000000001
+  ],
+  "median_ticks_second": 934.8808045233619,
+  "action_count": 2808,
+  "state": "4f719e308f5dfd06856a9ee4cd8a992ff746ed8a4ae1174224bb97d4eef8aea1",
+  "peak_python_mib": 0.6818208694458008,
+  "db_bytes": 1359872,
+  "verify": {
+    "run": 1,
+    "verified_frames": 257,
+    "state_sha256": "4f719e308f5dfd06856a9ee4cd8a992ff746ed8a4ae1174224bb97d4eef8aea1",
+    "source_matches": true
+  },
+  "persistent_step_median_ms": 17.63665000000003,
+  "persistent_step_p95_ms": 32.79769999999971,
+  "persistent_step_max_ms": 97.2957000000001
+}

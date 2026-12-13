@@ -1,0 +1,38 @@
+{
+  "seed": 173,
+  "worlds": [
+    {
+      "id": "Atlas", "kind": "algebraic", "size": 8, "law": 0,
+      "entities": ["table","latent","table","latent","fsm","random"],
+      "policy": "information", "depth": 6,
+      "labels": [6,0,3,2,4,1,7,5],
+      "schedule": [{"tick":80,"law":2},{"tick":160,"law":0}]
+    },
+    {
+      "id": "Weave", "kind": "constructive", "size": 8,
+      "entities": ["table","latent","fsm","random"], "mixed": true,
+      "energy": 20, "stock": 20, "recharge": 2
+    },
+    {
+      "id": "Relay", "kind": "relational", "size": 8,
+      "entities": ["latent","random","table","fsm"], "drift": 0.03,
+      "rules": [[1,7,4],[2,0,6],[3,1,7],[4,2,1],[5,3,0],[6,4,7],[7,5,2],[0,6,2]]
+    },
+    {
+      "id": "Gate", "kind": "cellular", "size": 16, "law": 90,
+      "entities": ["table","latent"], "boundary": "fixed",
+      "initial": [0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0]
+    }
+  ],
+  "channels": [
+    {"source":"Atlas","target":"Weave","kind":"information","period":3,"map":[1,null,1,2,0,null,0,1]},
+    {"source":"Relay","target":"Weave","kind":"resource","period":2},
+    {"source":"Weave","target":"Relay","kind":"structural","period":11},
+    {"source":"Relay","target":"Atlas","kind":"educational","period":37},
+    {"source":"Atlas","target":"Relay","kind":"migration","period":43},
+    {"source":"Relay","target":"Weave","kind":"evolutionary","period":53},
+    {"source":"Gate","target":"Relay","kind":"causal","period":13},
+    {"source":"Atlas","target":"Gate","kind":"hierarchical","period":2}
+  ],
+  "evolution":{"mode":"quality_diversity","interval":32,"inherit":false,"assortative":true}
+}

@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eidos-local-lab"
+version = "0.2.0"
+description = "Seeded abstract universes and local research observatory"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+eidos = "eidos.__main__:main"
+
+[tool.setuptools]
+packages = ["eidos"]
+
+[tool.setuptools.package-data]
+eidos = ["static/*.html", "static/*.css", "static/*.js"]

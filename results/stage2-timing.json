@@ -1,0 +1,111 @@
+{
+  "machine": {
+    "system": "Windows",
+    "os_release": "10",
+    "python": "3.9.13",
+    "logical_processors": 12,
+    "cpu": "Intel(R) Core(TM) i7-10810U CPU @ 1.10GHz",
+    "model": "Latitude 5410",
+    "physical_ram_bytes": 16760946688
+  },
+  "source": "44ca9647bb3855736c7b4e4b6422b395534220f0b44f46b57d430aa90946a08b",
+  "protocols": {
+    "EXP-011": {
+      "ms": [
+        15.077600000000025,
+        14.95279999999999,
+        15.046299999999956,
+        14.815899999999992,
+        14.778699999999978
+      ],
+      "median_ms": 14.95279999999999
+    },
+    "EXP-012": {
+      "ms": [
+        131.65380000000005,
+        125.67660000000002,
+        121.96180000000001,
+        123.10349999999993,
+        124.41400000000003
+      ],
+      "median_ms": 124.41400000000003
+    },
+    "EXP-013": {
+      "ms": [
+        237.55020000000005,
+        343.1251,
+        146.50230000000008,
+        229.5449999999999,
+        258.1365
+      ],
+      "median_ms": 237.55020000000005
+    }
+  },
+  "seed_range": [
+    871,
+    875
+  ],
+  "depth_inference": {
+    "adaptive": {
+      "samples": [
+        {
+          "wall_ms": 10.29776,
+          "cpu_ms": 12.5
+        },
+        {
+          "wall_ms": 10.247159999999944,
+          "cpu_ms": 9.375
+        },
+        {
+          "wall_ms": 10.216020000000015,
+          "cpu_ms": 12.5
+        },
+        {
+          "wall_ms": 11.260120000000029,
+          "cpu_ms": 9.375
+        },
+        {
+          "wall_ms": 11.96256,
+          "cpu_ms": 12.5
+        },
+        {
+          "wall_ms": 11.303739999999962,
+          "cpu_ms": 12.5
+        }
+      ],
+      "median_wall_ms": 10.778940000000015,
+      "mean_cpu_ms": 11.458333333333334
+    },
+    "fixed": {
+      "samples": [
+        {
+          "wall_ms": 10.456379999999932,
+          "cpu_ms": 9.375
+        },
+        {
+          "wall_ms": 10.153459999999992,
+          "cpu_ms": 9.375
+        },
+        {
+          "wall_ms": 10.647640000000003,
+          "cpu_ms": 9.375
+        },
+        {
+          "wall_ms": 11.281340000000029,
+          "cpu_ms": 12.5
+        },
+        {
+          "wall_ms": 11.179960000000033,
+          "cpu_ms": 12.5
+        },
+        {
+          "wall_ms": 11.30570000000004,
+          "cpu_ms": 9.375
+        }
+      ],
+      "median_wall_ms": 10.913800000000018,
+      "mean_cpu_ms": 10.416666666666666
+    }
+  },
+  "method": "Single process. Full protocol wall time after one warmup. Inference per 144 queries, six alternating blocks of five seeds. Excludes training, generation, scoring, storage and rendering."
+}

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EIDOS · Transfer and adaptation</title>
+<style>
+:root{--ink:#152931;--paper:#f5f5ee;--jade:#006d60;--blue:#475f9d;--rust:#ad4828;--rule:#d5ddd6;--light:#d5f0e7;--sub:#4d6268}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,sans-serif;color:var(--ink);background:var(--paper);font-size:15px}aside,main{max-width:1170px;margin:auto;padding:0 34px}
+header{background:#0d2731;color:#f2f7ef}aside{padding-top:23px;padding-bottom:33px}footer,.line{display:flex;align-items:center;justify-content:space-between;gap:13px;flex-wrap:wrap}aside>.line{border-bottom:1px solid #355158;padding-bottom:15px;color:#b1cec9}.logo{font-weight:750;letter-spacing:4px;font-size:19px;color:#92f1d4}small,.label,code{font-family:Consolas,monospace;font-size:13px;letter-spacing:.03em}.label{color:var(--sub);display:block;text-transform:uppercase;font-size:12px;font-weight:bold}
+h1{font:normal clamp(34px,4.2vw,59px)/1.05 Georgia,serif;letter-spacing:-.04em;margin:.48em 0 .24em}h2{font:normal 29px/1.13 Georgia,serif;letter-spacing:-.025em;margin:13px 0}h3{font-size:16px;margin:0}p{line-height:1.55;margin:6px 0;color:var(--sub)}header p{color:#c3d9d7;max-width:780px;font-size:16px}
+button,select{font:inherit;color:inherit;cursor:pointer;border:1px solid var(--rule);background:white;padding:8px 12px;border-radius:5px}button:hover{background:#ebf4ef}button[aria-pressed=true]{background:var(--light);border-color:var(--jade);color:#07574d}button:focus-visible,select:focus-visible{outline:3px solid #db8723;outline-offset:3px}
+nav{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:22px 0}nav button{padding:17px 20px;display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:4px}nav b{font-weight:600;font-size:18px}nav em{font:normal 25px/1.2 Consolas,monospace;letter-spacing:-1px}
+section{background:white;border:1px solid var(--rule);border-radius:9px;margin-bottom:19px;padding:24px}article{display:grid;grid-template-columns:1.3fr 1fr;gap:34px}article>div:last-child{border-left:1px solid var(--rule);padding-left:28px}article p{font-size:14px;max-width:480px}#subtitle{max-width:770px}hr{margin:19px 0;border:none;border-top:1px solid var(--rule)}
+.bar{display:grid;grid-template-columns:134px minmax(0,1fr) 55px;align-items:center;gap:12px;font-size:14px;margin:12px 0}.track{height:14px;overflow:hidden;border-radius:3px;background:#e8eeeb}.track i{display:block;height:100%;background:var(--jade)}.bar strong{text-align:right;font:14px Consolas,monospace}
+.metric{font:normal 31px Georgia,serif;color:var(--jade);letter-spacing:-.03em}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}td,th{padding:9px 8px;border-bottom:1px solid var(--rule);text-align:right}td:first-child,th:first-child{text-align:left}td{font-size:14px}th{font-size:12px;color:var(--sub)}.scroll{overflow:auto}.buttons{display:flex;gap:7px;flex-wrap:wrap;font-size:14px;margin-bottom:12px}
+select{font-size:14px}a{color:var(--jade);text-underline-offset:4px}footer{padding:5px 0 35px}footer div{display:flex;gap:18px;flex-wrap:wrap}summary{cursor:pointer;color:var(--jade)}#chart{min-height:240px}#question{margin:0 0 5px;color:var(--jade)}.effect b{display:block;color:var(--jade);font-size:18px;letter-spacing:-.03em}.effect{display:grid;gap:16px;grid-template-columns:1.1fr 1fr;margin-top:22px}.effect .label{margin-bottom:6px}
+#dots{display:grid;gap:4px;grid-template-columns:repeat(32,1fr);margin:14px 0}#dots button{border:none;border-radius:3px;padding:0;height:18px}#dots button[aria-pressed=true]{outline:2px solid #111;outline-offset:1px}#dots button:hover{opacity:.7}u{color:var(--jade);text-decoration:none}u.bad{color:var(--rust)}.detail{font-size:13px}
+@media(max-width:850px){aside,main{padding-left:18px;padding-right:18px}article{grid-template-columns:1fr;gap:18px}article>div:last-child{padding:15px 0 0;border:0;border-top:1px solid var(--rule)}section{padding:16px}nav{gap:6px}nav button{padding:9px}nav b{font-size:14px}nav em{font-size:17px}.bar{grid-template-columns:112px minmax(0,1fr) 50px;gap:7px;font-size:13px}#dots{grid-template-columns:repeat(16,1fr)}.effect{gap:10px}.effect b{font-size:16px}}
+@media(max-width:530px){nav{grid-template-columns:1fr}nav button{display:grid;grid-template-columns:50px 1fr 85px;align-items:center}nav em{text-align:right}nav .label{font-size:10px}h2{font-size:25px}.line h3{font-size:15px}#dots button{height:23px}}
+</style></head><body>
+<header><aside><div class="line"><span class="logo">EIDOS</span><small>STAGE 02　 /　 12 DEC 2026</small></div>
+<h1>What transfers when a world changes?</h1>
+<p>Across 192 trials, matching structure helped with unfamiliar labels. A timing cue made extra computation useful. Copying past experience gave no clear advantage on unseen pairs after the rules changed.</p></aside></header>
+<main><nav id="tabs" aria-label="Experiment"></nav>
+<section><div class="line"><div><span class="label" id="question"></span><h2 id="title"></h2></div><label>View　<select id="pick"></select></label></div>
+<p id="subtitle"></p><hr><article><div id="chart"></div><div><small>ACROSS ALL 64 SEEDS</small><h3 id="finding"></h3><p id="message"></p><div id="facts" class="effect"></div></div></article></section>
+<section><div class="line"><h3>Paired differences by seed</h3><small id="signs"></small></div><div id="dots"></div>
+<p class="detail">Choose a square to inspect that seed. <u>Green</u> means a positive difference, gray a tie and <u class="bad">rust</u> a negative difference. The colors show direction only. Seed order runs left to right from 7100 to 7163.</p>
+<details><summary>View all 64 differences</summary><div class="scroll"><table id="raw"></table></div></details></section>
+<p class="detail">Each experiment uses 64 independent seeds with paired conditions. Effects are percentage points (pp). The aggregate 95% intervals use 4,000 bootstrap resamples of seeds. They describe this panel without adjustment for multiple comparisons. Selected-seed values are individual observations.</p>
+<footer><small>EIDOS 0.2.0　·　LOCAL RESULTS</small><div><a href="STAGE2.md">Research report</a><a href="stage2.json">Data</a><a href="../docs/stage2-plan.md">Evaluation plan</a></div></footer></main>
+<script id="dataset" type="application/json">__DATA__</script>
+<script>
+const D=JSON.parse(document.querySelector('#dataset').textContent);
+const $=id=>document.getElementById(id), pp=x=>(x>0?'+':'')+(100*x).toFixed(2)+' pp', pct=x=>(100*x).toFixed(1)+'%';
+const labels=['Alignment','Depth','Inheritance'];
+const titles=['A map between unfamiliar labels','More steps for longer paths','When memory becomes stale'];
+const explanation=['The learner matched nodes across two 24-state graphs, then predicted an operation it had never seen in the target. The primary comparison uses zero supplied correspondences.','A small recurrent model followed sequences of hidden transformations. Each neural condition received 720 updates per seed. A noisy sensor indicated when a sequence might end.','Eight agents learned under matched exposure and replacement ages. After the final birth, all action rules either stayed fixed or changed. Six pairs were withheld throughout.'];
+const findings=['The symbolic method still wins','The timing signal matters','Keep inheritance optional'];
+const notes=['The learned score beat persistence lookup and equal feature weights. Exact search over cycle rotations did better. A single anchor fixes a directed cycle, so more anchors add little. Rewiring the target operation erased the benefit.','Adaptive depth helped most when a composition exceeded the fixed five-step budget. Shuffling the end signal reduced accuracy to 16.2%. Training supplied endpoint times. These results do not show that the model discovered when to stop on its own.','On the primary test, the interval includes zero. For previously seen pairs, copying helped when the law remained stable and hurt after a switch. The primary comparison also changes which parents survive.'];
+let idx=0,row=-1,filter=0;
+const fact=(title,value)=>'<div><span class="label">'+title+'</span><b>'+value+'</b></div>';
+const bar=(title,x,color='var(--jade)')=>'<div class="bar"><span>'+title+'</span><div class="track"><i style="width:'+100*x+'%;background:'+color+'"></i></div><strong>'+pct(x)+'</strong></div>';
+const buttons=names=>'<div class="buttons">'+names.map((n,i)=>'<button data-filter="'+i+'" aria-pressed="'+(filter===i)+'">'+n+'</button>').join('')+'</div>';
+function draw(){
+ const data=D[idx], selected=row<0?data:data.rows[row], m=selected.m;
+ let out='';
+ if(idx===0){
+ const a=[0,1,3][filter];
+ out=buttons(['No anchors','1 anchor','3 anchors'])+bar('Learned',m['learned_'+a])+bar('Lookup',m['lookup_'+a],'#76868c')+bar('Raw transfer',m['raw_'+a],'#76868c')+bar('Fixed weights',m['uniform_'+a],'#475f9d')+bar('Symbolic',m['symbolic_'+a],'#475f9d')+bar('Rewired target',m['rewired_'+a],'#ad4828');
+ }else if(idx===1){
+ const size=[0,8,16,32][filter], cells=selected.cells.filter(c=>!size||c.size===size);
+ out=buttons(['All sizes','8 states','16 states','32 states'])+'<div class="scroll"><table><tr><th>Length</th><th>Adaptive</th><th>Fixed</th><th>Oracle</th><th>Mean steps</th></tr>';
+ for(const len of [2,4,6,8]){const values=cells.filter(c=>c.length===len), avg=k=>values.reduce((s,v)=>s+v[k],0)/values.length;
+ out+='<tr><td>'+len+'</td><td><u>'+pct(avg('adaptive'))+'</u></td><td>'+pct(avg('fixed'))+'</td><td>'+pct(avg('oracle'))+'</td><td>'+avg('mean_depth').toFixed(2)+'</td></tr>'}
+ out+='</table></div><p class="detail">Oracle uses the true length. Mean steps refer to the adaptive arm. The fixed arm spends five on every query.</p>';
+ }else{
+ const choice=['objective','random','niche'][filter];
+ out=buttons(['Objective','Random','Niche'])+'<div class="scroll"><table><tr><th>Law and probe</th><th>Inherited</th><th>Fresh</th><th>Difference</th></tr>';
+ for(const law of ['shifted','stationary'])for(const probe of ['held_out','delayed_seen']){
+ const v=k=>m[law+'_'+choice+'_'+k+'_'+probe], diff=v('on')-v('off');
+ out+='<tr><td>'+(law==='shifted'?'Changed':'Stable')+' · '+(probe==='held_out'?'unseen':'seen')+'</td><td>'+pct(v('on'))+'</td><td>'+pct(v('off'))+'</td><td><u class="'+(diff<0?'bad':'')+'">'+pp(diff)+'</u></td></tr>'}
+ out+='</table></div><p class="detail">Seen pairs were tested after a delay. Fresh agents start each generation without acquired parameters.</p>';
+ }
+ $('chart').innerHTML=out;
+ $('facts').innerHTML=fact('Selected effect',pp(m.effect))+fact('Panel interval',data.ci.map(x=>(x*100).toFixed(2)).join(' to ')+' pp')+fact('Primary treatment',pct(m[['learned_0','adaptive','shifted_objective_on_held_out'][idx]]))+fact('Primary control',pct(m[['lookup_0','fixed','shifted_objective_off_held_out'][idx]]));
+ $('question').textContent=data.code+'　/　'+(row<0?'Panel mean':'Seed '+selected.seed);
+ $('title').textContent=titles[idx];$('subtitle').textContent=explanation[idx];
+ $('finding').textContent=findings[idx];$('message').textContent=notes[idx]+' The primary comparison stays fixed as you explore the controls.';
+ $('tabs').innerHTML=D.map((d,i)=>'<button data-tab="'+i+'" aria-pressed="'+(idx===i)+'"><span class="label">'+d.code+'</span><b>'+labels[i]+'</b><em>'+pp(d.effect)+'</em></button>').join('');
+ $('signs').textContent=data.above+' positive · '+data.tied+' tied · '+(64-data.above-data.tied)+' negative';
+ $('dots').innerHTML=data.rows.map((r,i)=>'<button data-index="'+i+'" aria-pressed="'+(i===row)+'" style="background:'+(r.m.effect>0?'#178473':r.m.effect<0?'#c36742':'#c6cecd')+'" title="'+r.seed+'　'+pp(r.m.effect)+'" aria-label="Seed '+r.seed+', '+pp(r.m.effect)+'"></button>').join('');
+ $('pick').value=row;
+ $('raw').innerHTML='<tr><th>Seed</th><th>Difference</th></tr>'+data.rows.map(r=>'<tr><td>'+r.seed+'</td><td>'+pp(r.m.effect)+'</td></tr>').join('');
+}
+$('pick').innerHTML='<option value="-1">Panel mean</option>'+D[0].rows.map((r,i)=>'<option value="'+i+'">Seed '+r.seed+'</option>').join('');
+$('pick').onchange=e=>{row=+e.target.value;draw()};
+document.addEventListener('click', e=>{const button=e.target.closest('button');if(!button)return;const d=button.dataset;
+ if('tab'in d){idx=+d.tab;filter=0;row=-1}else if('filter'in d){filter=+d.filter}else{row=+d.index}
+ draw();const key=Object.keys(d)[0];document.querySelector('[data-'+key+'="'+d[key]+'"]').focus({preventScroll:true});
+});draw();
+</script></body></html>

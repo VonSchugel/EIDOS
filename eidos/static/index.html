@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>EIDOS · Local observatory</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to workspace</a>
+  <aside id="rail">
+    <div class="brand">
+      <svg viewBox="-20 -20 40 40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65">
+        <ellipse rx="18" ry="7.5" transform="rotate(-30)"/>
+        <ellipse rx="18" ry="7.5" transform="rotate(30)"/>
+        <ellipse rx="18" ry="7.5" transform="rotate(90)"/>
+        <circle r="2" fill="currentColor"/>
+      </svg>
+      EIDOS
+    </div>
+    <nav id="nav" aria-label="Workspaces"></nav>
+    <div class="foot">
+      <span class="eyebrow">Local session</span>
+      <button data-do="stop" class="bare danger" id="stop">End session</button>
+    </div>
+  </aside>
+  <div class="shell">
+    <header id="toolbar">
+      <button class="bare" data-do="menu" id="menu" aria-expanded="false" aria-controls="rail" aria-label="Show workspaces"></button>
+      <button class="bare run-name" data-page="archive" title="Open research archive" id="run-label">EIDOS</button>
+      <span id="status" role="status">Connecting</span>
+      <div class="controls">
+        <button id="play" class="accent" data-do="play" disabled>Run</button>
+        <button id="step" data-do="step" disabled>Step</button>
+        <select id="speed" aria-label="Ticks per update" title="Ticks per update">
+          <option value="1">1×</option><option value="2">2×</option><option value="4">4×</option>
+          <option value="8">8×</option><option value="16">16×</option>
+        </select>
+        <button data-do="branch" id="branch" disabled>Branch</button>
+      </div>
+    </header>
+    <div id="notice" role="alert" hidden></div>
+    <main id="main" tabindex="-1"></main>
+  </div>
+  <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+  <noscript>JavaScript must be enabled for the interactive observatory.</noscript>
+</body>
+</html>

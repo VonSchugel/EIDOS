@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.sqlite3*
+!results/pilot.sqlite3
+!results/stage2.sqlite3
+*.db*
+.venv/
+build/
+dist/
+*.egg-info/

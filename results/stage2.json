@@ -1,0 +1,1467 @@
+{
+  "version": "0.2.0",
+  "source": "44ca9647bb3855736c7b4e4b6422b395534220f0b44f46b57d430aa90946a08b",
+  "python": "3.9.13",
+  "method": "Paired seed means. 4000 percentile bootstrap resamples, RNG 8128. Exploratory, no multiplicity correction.",
+  "results": {
+    "EXP-011": {
+      "description": "Learned alignment minus persistence lookup on 24 unseen target transitions, without anchors.",
+      "caveat": "Known cycle structure and supervised synthetic pairs provide strong priors. A successful transfer can come from the features alone.",
+      "n": 64,
+      "effect": 0.8763020833333334,
+      "median": 0.8958333333333333,
+      "sd": 0.10524409720070209,
+      "percentile95": [
+        0.8502604166666666,
+        0.9010416666666666
+      ],
+      "wins": 64,
+      "ties": 0,
+      "means": {
+        "learned_0": 0.9205729166666666,
+        "symbolic_0": 1.0,
+        "uniform_0": 0.8854166666666666,
+        "scrambled_0": 0.048828125,
+        "raw_0": 0.047526041666666664,
+        "lookup_0": 0.04427083333333333,
+        "rewired_0": 0.045572916666666664,
+        "rewired_lookup_0": 0.04231770833333333,
+        "oracle_0": 1.0,
+        "coverage_0": 0.9596354166666666,
+        "match_0": 0.958984375,
+        "query_coverage_0": 0.9212239583333334,
+        "learned_1": 1.0,
+        "symbolic_1": 1.0,
+        "uniform_1": 1.0,
+        "scrambled_1": 0.051432291666666664,
+        "raw_1": 0.047526041666666664,
+        "lookup_1": 0.04427083333333333,
+        "rewired_1": 0.044921875,
+        "rewired_lookup_1": 0.04231770833333333,
+        "oracle_1": 1.0,
+        "coverage_1": 1.0,
+        "match_1": 1.0,
+        "query_coverage_1": 1.0,
+        "learned_3": 1.0,
+        "symbolic_3": 1.0,
+        "uniform_3": 1.0,
+        "scrambled_3": 0.064453125,
+        "raw_3": 0.047526041666666664,
+        "lookup_3": 0.04427083333333333,
+        "rewired_3": 0.044921875,
+        "rewired_lookup_3": 0.04231770833333333,
+        "oracle_3": 1.0,
+        "coverage_3": 1.0,
+        "match_3": 1.0,
+        "query_coverage_3": 1.0,
+        "symmetric_abstention": 1.0,
+        "unrelated_support": 0.04817708333333333,
+        "effect": 0.8763020833333334,
+        "over_uniform": 0.03515625,
+        "over_symbolic": -0.07942708333333334,
+        "negative_effect": 0.0032552083333333335,
+        "support_effect": 0.0039062499999999996,
+        "specificity": 0.873046875
+      },
+      "by_seed": [
+        {
+          "seed": 7100,
+          "effect": 0.6666666666666666,
+          "digest": "bc6b200ace38b1c6c6bb752f265e4034fa63f7016b7a0a38000dba95e7d8d87f"
+        },
+        {
+          "seed": 7101,
+          "effect": 0.9583333333333334,
+          "digest": "9050c07e405e01981a68c8e722e09f27615dda5fc143ba7d2ee402b6757ffc87"
+        },
+        {
+          "seed": 7102,
+          "effect": 0.875,
+          "digest": "7e20333eaf6e9074030d82ecd066dadebc7cb46ec7c385a9dfbba8960d473f36"
+        },
+        {
+          "seed": 7103,
+          "effect": 1.0,
+          "digest": "4864642cda5da342db2f78377a4baf11fabbb4c17b6baa174fc147a7f3d22a58"
+        },
+        {
+          "seed": 7104,
+          "effect": 0.9583333333333334,
+          "digest": "0215405955c932ebfd03309f8dab751c83355ebafc0c29b878a0d64845fbe8f1"
+        },
+        {
+          "seed": 7105,
+          "effect": 0.875,
+          "digest": "6c1ab9bd47d587d7dfa85945e8c576423ad3be4542a65c177a5f36ee9928f846"
+        },
+        {
+          "seed": 7106,
+          "effect": 1.0,
+          "digest": "e5593ec539ff1759bc83611ed17f72f887a35ea4807527524e8030620b93e148"
+        },
+        {
+          "seed": 7107,
+          "effect": 0.875,
+          "digest": "8610f1be2fe9d3a01d6048080eb700ead30a77c2f871bf183ea829c630cd35a1"
+        },
+        {
+          "seed": 7108,
+          "effect": 0.7916666666666667,
+          "digest": "8a5fa181b2271a0bb148a155398e838dd13fbfa3b0623221c1c9194124d4b27f"
+        },
+        {
+          "seed": 7109,
+          "effect": 0.7083333333333334,
+          "digest": "c087880b70f1bdd4e510de4226599007e898fc4103448ccb24f5e35e72929a3d"
+        },
+        {
+          "seed": 7110,
+          "effect": 0.875,
+          "digest": "c890a9d89321569f6ecd2916410d8714c62300d51895a141042c4221ea226db8"
+        },
+        {
+          "seed": 7111,
+          "effect": 0.7916666666666666,
+          "digest": "135f87ee10a5d831ddb1bcf482ba73e95205580fd29fbb83f86c9793238d8972"
+        },
+        {
+          "seed": 7112,
+          "effect": 0.9166666666666666,
+          "digest": "fd22fa0935efa0a99168cddf8e1ad85b55f55ddc1f753788e800d62ce36add41"
+        },
+        {
+          "seed": 7113,
+          "effect": 0.7083333333333334,
+          "digest": "6be0d4f0fefed355c602e641f3e7e02388a1486affcb916b2786041e6e7941a7"
+        },
+        {
+          "seed": 7114,
+          "effect": 0.875,
+          "digest": "af4f99223672e4699e8404062803153d4f380785c75f94cc2156c05e31145e44"
+        },
+        {
+          "seed": 7115,
+          "effect": 0.9166666666666666,
+          "digest": "bb5762b2da06cb4add75924aae41692b1357b1436b659b675e2cf3a0b67e8fbe"
+        },
+        {
+          "seed": 7116,
+          "effect": 0.8333333333333334,
+          "digest": "c0c3be1c3682a87c663002cd64496618d3736111cafc5c0a8706a0a66d2564c2"
+        },
+        {
+          "seed": 7117,
+          "effect": 0.875,
+          "digest": "3f0dcfe3eacc1f6f248132c286095342eec89794aac46805ca844f03dddfe083"
+        },
+        {
+          "seed": 7118,
+          "effect": 0.5416666666666666,
+          "digest": "a5602a9f637fa9eafdf83e9078760c101a0f5fdc1dff4b8c9bb37381239e7161"
+        },
+        {
+          "seed": 7119,
+          "effect": 1.0,
+          "digest": "e57ed8149deda0e3ab1665e21c193f8dcbd9165d004fa7af3ec4a99f48c81dde"
+        },
+        {
+          "seed": 7120,
+          "effect": 0.8333333333333334,
+          "digest": "53c81df83c91333675f9a8ed5e3c0da6412f33394a84a83bc2bbaf01e5edd909"
+        },
+        {
+          "seed": 7121,
+          "effect": 1.0,
+          "digest": "97d955131d3deb623b67d144205f4e2945aceb6bbf811d8bac0be43c954371ec"
+        },
+        {
+          "seed": 7122,
+          "effect": 0.75,
+          "digest": "1e63958888b766e55323d05973ff4105f5e60ea44d5c9f05008d06f0256963c6"
+        },
+        {
+          "seed": 7123,
+          "effect": 0.9583333333333334,
+          "digest": "992bb192f5096e22042b666ad880254a87f1800aabe394f7e5e84fa0214a4383"
+        },
+        {
+          "seed": 7124,
+          "effect": 0.875,
+          "digest": "b79b047b92591978e5c4db449e7cce69f09f3b70a2bb3959fc8b7b14b89c8247"
+        },
+        {
+          "seed": 7125,
+          "effect": 0.9583333333333334,
+          "digest": "21a9ca9f7196dd9bf25a1d8adc0edd284c092d487b1d976e464ee2672af2251e"
+        },
+        {
+          "seed": 7126,
+          "effect": 0.75,
+          "digest": "10c12961f94edc6b149a222b680fa5d2d59d82e5889fdddde541d80c8d80ecb4"
+        },
+        {
+          "seed": 7127,
+          "effect": 0.875,
+          "digest": "9f9f939faca7eaa9ea3dd525c38b13a19d2159ea68ec167a59e838efd0af3eab"
+        },
+        {
+          "seed": 7128,
+          "effect": 0.9166666666666666,
+          "digest": "07d96778c0adc92384d23eaf6e4005537edb98393280cafd0ee3e3608a1e64e7"
+        },
+        {
+          "seed": 7129,
+          "effect": 0.7083333333333334,
+          "digest": "e1ae939abe903b9400310e6f0b6f564ae25d7847b3324c7d6afc29e0106f7824"
+        },
+        {
+          "seed": 7130,
+          "effect": 0.9166666666666666,
+          "digest": "96d474ed3f59f58ea075621413840e151372bd78c7adb1085990dba7d072b70a"
+        },
+        {
+          "seed": 7131,
+          "effect": 0.9166666666666666,
+          "digest": "ed3ad32ba52de0cc472521cbae04caeac182c865fa10ec65675ddf70ff6f0ed1"
+        },
+        {
+          "seed": 7132,
+          "effect": 0.9583333333333334,
+          "digest": "f2cd91f5c01f70f32018b4ceb647a5da62fe91b081fa6ebc0b30887cce1c56b2"
+        },
+        {
+          "seed": 7133,
+          "effect": 0.9166666666666666,
+          "digest": "279b8017fbab33a4b0764da8d70785de16a3dd39e847d76111c5713471b7fa96"
+        },
+        {
+          "seed": 7134,
+          "effect": 0.625,
+          "digest": "819b6d7d6e59b6636d166cac89ffe25481e7c8c0c3a8e01dd5d85ed6561a1b3c"
+        },
+        {
+          "seed": 7135,
+          "effect": 0.875,
+          "digest": "89fbe18c2a9aa637f54285df7c087e4e79490396840802712f2199e962144e38"
+        },
+        {
+          "seed": 7136,
+          "effect": 0.7083333333333334,
+          "digest": "3628079e89ac8cf155506e5edfe3d602ba547a0dda97e6b34dd81af0efc33bcb"
+        },
+        {
+          "seed": 7137,
+          "effect": 1.0,
+          "digest": "0bd35d03947695cffb1ec58da462c90afbc3146c7111ab9aaa4b568f89de19d2"
+        },
+        {
+          "seed": 7138,
+          "effect": 0.7083333333333334,
+          "digest": "8cbd328341c016e6485e60a4d7d30a420f25fffef5c2446db5c81db19dfef11b"
+        },
+        {
+          "seed": 7139,
+          "effect": 1.0,
+          "digest": "754d510fdc8d4aca0b37e5c0647a04fea8bfb3820a67cc0d0058c4529adf1268"
+        },
+        {
+          "seed": 7140,
+          "effect": 0.7916666666666667,
+          "digest": "ee3963bbbb45a5232fa04f2d85c110ab23cd4591474bffa6f02c3e2ec757e45d"
+        },
+        {
+          "seed": 7141,
+          "effect": 0.9583333333333334,
+          "digest": "65f5720fcff718c96416ddb57eac6450e0833e10ab7159a9b515e8ed80c9d00a"
+        },
+        {
+          "seed": 7142,
+          "effect": 0.9583333333333334,
+          "digest": "c1c36c4637775c753a842e5f423f952c4247af9023b56bc1357fd7ca57c1ba9b"
+        },
+        {
+          "seed": 7143,
+          "effect": 0.9583333333333334,
+          "digest": "771f81e3f1fd26a0438306b7ba40876725f3c64bc53919edf81caf54ebb70cec"
+        },
+        {
+          "seed": 7144,
+          "effect": 0.9166666666666666,
+          "digest": "c87b8315e9c3cb060251f9f4976272b0c73e635ff291a08b8d14a8c344405013"
+        },
+        {
+          "seed": 7145,
+          "effect": 0.8333333333333334,
+          "digest": "cfe6ffd9ae911d0193dfddf53e3a9512a93010f3f1aec2e9b6a8bce9d8792373"
+        },
+        {
+          "seed": 7146,
+          "effect": 0.9166666666666666,
+          "digest": "3554b860596bcccb3eff5cef64adf67afac4a4b4d341684f83ed26aa4db79d02"
+        },
+        {
+          "seed": 7147,
+          "effect": 0.9583333333333334,
+          "digest": "a2cc042cf60faca890bf8b4a9d4d29cc6729269bb390d4617dfcd4637ff4222f"
+        },
+        {
+          "seed": 7148,
+          "effect": 1.0,
+          "digest": "51cfe5c2530f9e8b59eaacb5a1860ba0fb0ba30339e668e827f764b7a43924de"
+        },
+        {
+          "seed": 7149,
+          "effect": 0.9583333333333334,
+          "digest": "b825b1cd84d06599225de7f7c1fe952d655892617de3fa843a9bf105fbaaa0ee"
+        },
+        {
+          "seed": 7150,
+          "effect": 0.8333333333333334,
+          "digest": "9729e472d838302487a140ec18518c2b79c3cf7e51db74b12881f659942b686e"
+        },
+        {
+          "seed": 7151,
+          "effect": 0.9166666666666666,
+          "digest": "686d3b6d08b22bff4e09eb4b76042f3017b44a61f735d14d9c93d025390cede2"
+        },
+        {
+          "seed": 7152,
+          "effect": 0.875,
+          "digest": "bb97afa37de2eef7d750129728ccb68ac88fea969708acdf43ff3d3b91394b9d"
+        },
+        {
+          "seed": 7153,
+          "effect": 0.875,
+          "digest": "7dcfe543aaaa9952a49fd4496f83c215e29a2f525b17b62213beab74f2d7b89b"
+        },
+        {
+          "seed": 7154,
+          "effect": 0.9166666666666666,
+          "digest": "ef284097f97a267e7196588fe4708babda4ba46b49f70feb461d6e4dafd0e5ed"
+        },
+        {
+          "seed": 7155,
+          "effect": 1.0,
+          "digest": "ebb6920c12bda5e152d3502626e5320da4da048c1e3cd73347830f4a338c3efe"
+        },
+        {
+          "seed": 7156,
+          "effect": 0.7916666666666666,
+          "digest": "b55675918d19feb2146d2323bf53f65108d43f4c65fe3d57de9d8b0c7fef742c"
+        },
+        {
+          "seed": 7157,
+          "effect": 0.9583333333333334,
+          "digest": "58066613a1a28e25dc5b8357c691745d44aca2388bd481f9b5df42807d48a373"
+        },
+        {
+          "seed": 7158,
+          "effect": 0.9583333333333334,
+          "digest": "0b14d0a90230d091e5c6cce23ca9e32828a1ded2c85bbbda50936e977eb7de41"
+        },
+        {
+          "seed": 7159,
+          "effect": 0.875,
+          "digest": "f99bd0e7cc841ea0daebe952160ba151b2e574068d6d9d0ac6e654176d16c796"
+        },
+        {
+          "seed": 7160,
+          "effect": 1.0,
+          "digest": "de4ea59ef3d8421f749a63576cab117de81c045a1c084bbea74ff554e5f72250"
+        },
+        {
+          "seed": 7161,
+          "effect": 0.875,
+          "digest": "04edc492e1e978f1e683bf8608fcc15f4efb68474939756e6972acd2b761cb70"
+        },
+        {
+          "seed": 7162,
+          "effect": 0.7083333333333334,
+          "digest": "1e815e26d36ab3e290419aaf2d8b044086561764072d838cf3d652c189eb674f"
+        },
+        {
+          "seed": 7163,
+          "effect": 0.9583333333333334,
+          "digest": "fa217ea52c073e048c664c21ba0841320d13ec50ac8d7b95ad63953d99410d12"
+        }
+      ],
+      "secondary": {
+        "negative_effect": {
+          "mean": 0.0032552083333333335,
+          "percentile95": [
+            -0.011067708333333332,
+            0.018229166666666668
+          ]
+        },
+        "support_effect": {
+          "mean": 0.0039062499999999996,
+          "percentile95": [
+            -0.000651041666666667,
+            0.008463541666666666
+          ]
+        },
+        "over_uniform": {
+          "mean": 0.03515625,
+          "percentile95": [
+            0.020182291666666664,
+            0.05208333333333333
+          ]
+        },
+        "over_symbolic": {
+          "mean": -0.07942708333333334,
+          "percentile95": [
+            -0.10286458333333334,
+            -0.05729166666666667
+          ]
+        },
+        "specificity": {
+          "mean": 0.873046875,
+          "percentile95": [
+            0.84375,
+            0.9010416666666666
+          ]
+        },
+        "over_scrambled": {
+          "mean": 0.8717447916666666,
+          "percentile95": [
+            0.8444010416666666,
+            0.8971354166666666
+          ]
+        }
+      }
+    },
+    "EXP-012": {
+      "description": "Adaptive minus fixed-five endpoint accuracy at matched recurrent work across sizes and word lengths.",
+      "caveat": "The pointer update is supplied and end cues are supervised. Missing edges can obscure the answer even at oracle depth.",
+      "n": 64,
+      "effect": 0.14735243055555555,
+      "median": 0.14930555555555555,
+      "sd": 0.0325127904386502,
+      "percentile95": [
+        0.1394314236111111,
+        0.1554904513888889
+      ],
+      "wins": 64,
+      "ties": 0,
+      "means": {
+        "adaptive": 0.4993489583333333,
+        "fixed": 0.3519965277777778,
+        "shuffled": 0.4054904513888889,
+        "oracle": 0.5463324652777778,
+        "untrained": 0.1361762152777778,
+        "rewired": 0.07486979166666667,
+        "cue_shuffle": 0.1615668402777778,
+        "symbolic": 0.5463324652777778,
+        "coverage": 0.5287543402777778,
+        "mean_depth": 5.0,
+        "effect": 0.14735243055555555,
+        "trainable": 15,
+        "step_budget": 720,
+        "edge_slots": 40320,
+        "exact_halt": 0.853515625,
+        "training_nll": 0.03756572937601875,
+        "adaptive_long_large": 0.3483072916666667,
+        "fixed_long_large": 0.036783854166666664,
+        "oracle_long_large": 0.4059244791666667,
+        "adaptive_cycle": 0.4889322916666667,
+        "fixed_cycle": 0.3513454861111111,
+        "oracle_cycle": 0.5368923611111112,
+        "adaptive_affine": 0.509765625,
+        "fixed_affine": 0.3526475694444444,
+        "oracle_affine": 0.5557725694444444
+      },
+      "by_seed": [
+        {
+          "seed": 7100,
+          "effect": 0.1597222222222222,
+          "digest": "fad98963ebbdbef5d771f44a4419c1e56defeb44aaa536a644f43d27242dddf2"
+        },
+        {
+          "seed": 7101,
+          "effect": 0.125,
+          "digest": "611152a482b3e0bde2061e42a2cdacc61f9f21153fd50aa3dc45bae96a335068"
+        },
+        {
+          "seed": 7102,
+          "effect": 0.19444444444444448,
+          "digest": "62b31e80c5eec2700d1906fb8faacf77870ef22f54b05b0398921338e75e52dc"
+        },
+        {
+          "seed": 7103,
+          "effect": 0.15277777777777773,
+          "digest": "11285211d62b690e73fa9954ffd10d972fb17feb5f40434e3137c3c99b454481"
+        },
+        {
+          "seed": 7104,
+          "effect": 0.20833333333333337,
+          "digest": "3e9c629a6185a72e7a4311ffa1374723b705c7db5458ded9f4537c1640e3fae4"
+        },
+        {
+          "seed": 7105,
+          "effect": 0.1527777777777778,
+          "digest": "5220787349681234971ddd148250c1aa85c56a35851611013e6ce98160e3e780"
+        },
+        {
+          "seed": 7106,
+          "effect": 0.20138888888888884,
+          "digest": "bd7bbf6331e240651d4786767748a8441053f24690dacded7763249a65b43881"
+        },
+        {
+          "seed": 7107,
+          "effect": 0.125,
+          "digest": "4a7da18ff98973f92af7fc8cf90a19c41a654c7a397e7f8365362770bf17fbb2"
+        },
+        {
+          "seed": 7108,
+          "effect": 0.09027777777777779,
+          "digest": "53c581ccf8930ac50e2a9752f1639af76bbfeb888ab4db1c3313eb55270cc659"
+        },
+        {
+          "seed": 7109,
+          "effect": 0.1388888888888889,
+          "digest": "23818ddb32802ba7e4478e1beeae929697361903ec819436bb401251110451ca"
+        },
+        {
+          "seed": 7110,
+          "effect": 0.10416666666666663,
+          "digest": "8e92a674de7fef076917bf17916e4211c3d91feaeb8eb64c37462363217a4c07"
+        },
+        {
+          "seed": 7111,
+          "effect": 0.16666666666666669,
+          "digest": "8da1edbd964db95282c0303435b256734b79735a6bb55fa95aac75df95e7b680"
+        },
+        {
+          "seed": 7112,
+          "effect": 0.1527777777777778,
+          "digest": "fea7bf38da077fcfee7c2fd407cd2d14f9c238d994468f0aa5ae33b323691341"
+        },
+        {
+          "seed": 7113,
+          "effect": 0.15972222222222227,
+          "digest": "fbcf90d5fe8f3271cc2c1064b4350151df42ef57b2f90fbf57a26721143f2e27"
+        },
+        {
+          "seed": 7114,
+          "effect": 0.18055555555555552,
+          "digest": "d92aef2fdab79e969e4d0a5ba69e90cceebfaa61c75e5a32cb61d901879228de"
+        },
+        {
+          "seed": 7115,
+          "effect": 0.1875,
+          "digest": "cc95e215e9aed1c209f1d27de5c0dcf726e67f627e617ad009b6fe1286dbeabd"
+        },
+        {
+          "seed": 7116,
+          "effect": 0.1111111111111111,
+          "digest": "b8436bd6c7c0f2a004a66d8f6e33cc774b8e88f593b7e813d82c8cd0b9cca963"
+        },
+        {
+          "seed": 7117,
+          "effect": 0.1597222222222222,
+          "digest": "38a0dd708e902154471481fd92a561279761c454bfdea049e6aaa723ce48fd7b"
+        },
+        {
+          "seed": 7118,
+          "effect": 0.125,
+          "digest": "b0d75cd49e632ce83b966bc0d2258d2b1ea912b69b451e31880304d5648e9df3"
+        },
+        {
+          "seed": 7119,
+          "effect": 0.11805555555555558,
+          "digest": "5cf63c56fa9f341e241d580e4f2b82e209bfe53b508c381769516abe1820a5f9"
+        },
+        {
+          "seed": 7120,
+          "effect": 0.20833333333333337,
+          "digest": "5358ebc7ff77c6663542dcf64a1cb50b52c559904341ca39d907f800b2f20cd3"
+        },
+        {
+          "seed": 7121,
+          "effect": 0.18055555555555558,
+          "digest": "af4715bbf9fbd544fb3ea3394d6b0ce0970c2a64cd8e35c58fd44c141d89be02"
+        },
+        {
+          "seed": 7122,
+          "effect": 0.15972222222222227,
+          "digest": "936a1b6ace00ae43a4db4c61c2545b58bd1f9f2096ab344088cf6db2bf5b2c10"
+        },
+        {
+          "seed": 7123,
+          "effect": 0.11805555555555558,
+          "digest": "e551b9d0d2f7ee401a9348ee9bcf0e0e104610fdbea33a335e7d4a0cb4e360c5"
+        },
+        {
+          "seed": 7124,
+          "effect": 0.09027777777777773,
+          "digest": "a00f80f4ca891d58f9e3907c9da3b9813c04cdcd2df6c4cdc8d192ab38d84963"
+        },
+        {
+          "seed": 7125,
+          "effect": 0.13194444444444442,
+          "digest": "010e1a4ebb5ab3cb0135d7d37c381c2ec4d28e3fff7de319ade4127b9bbdb624"
+        },
+        {
+          "seed": 7126,
+          "effect": 0.16666666666666663,
+          "digest": "6fc6d22255590f0936cb3eed9fcbcdc5d1102d2e625388b8f0501f0cabc5158b"
+        },
+        {
+          "seed": 7127,
+          "effect": 0.15972222222222227,
+          "digest": "db24175c097564966989e6b8454999a2294eb386fefde70f889f4938ba590612"
+        },
+        {
+          "seed": 7128,
+          "effect": 0.13194444444444442,
+          "digest": "d65359b71ac3a22cf84cf58fc74216f46487ce109b7e5fe8d097e23180de4dd0"
+        },
+        {
+          "seed": 7129,
+          "effect": 0.13194444444444442,
+          "digest": "fe2f68932487714b123d7fd0692fd129f64427e85dc49d3ae7777b3faaa49b34"
+        },
+        {
+          "seed": 7130,
+          "effect": 0.1597222222222222,
+          "digest": "f64948d9fa86773d67096a22a461a22ff1fea345e38ee3fd193d7acef7ce7ffb"
+        },
+        {
+          "seed": 7131,
+          "effect": 0.14583333333333331,
+          "digest": "3f5e297c576b084679ec77b8758ebe17ab07aa8f5bb5557490489ec78647ed8b"
+        },
+        {
+          "seed": 7132,
+          "effect": 0.20138888888888884,
+          "digest": "8e27b967cddc57a45cd54cc41386dcd1200821e240dea745d61176db0e24bd4d"
+        },
+        {
+          "seed": 7133,
+          "effect": 0.125,
+          "digest": "c372e2d0d50eb94ac88397e9553f9532fc0748ac23e66ea82092e1f5d7984d4b"
+        },
+        {
+          "seed": 7134,
+          "effect": 0.14583333333333337,
+          "digest": "3c464f85b9f53103f0633a1539ae8984ec14f00febbb35d88ba7e5840a66dde3"
+        },
+        {
+          "seed": 7135,
+          "effect": 0.125,
+          "digest": "b5b98f08690792b78cc79b31f590e19397c3969a2fbb1c426f537a090983c4d1"
+        },
+        {
+          "seed": 7136,
+          "effect": 0.18055555555555558,
+          "digest": "bdb8ff271fac9495f35dd904e3fc94b3b17b579655fc9ee529c64b38ba3b2170"
+        },
+        {
+          "seed": 7137,
+          "effect": 0.0763888888888889,
+          "digest": "e0fc960da8bb22a4763ca768155a3ff3da75797e46129ec28a819452b52e37c4"
+        },
+        {
+          "seed": 7138,
+          "effect": 0.1388888888888889,
+          "digest": "7c98c787b8904c8825073dec8c48eb00872431f067d8d7d8b225cc2a40090895"
+        },
+        {
+          "seed": 7139,
+          "effect": 0.11111111111111116,
+          "digest": "f9a67d2b34b32a1a96050162bd3bb0c26798e5022627b3ffb9a6bb0b1ade024f"
+        },
+        {
+          "seed": 7140,
+          "effect": 0.11805555555555552,
+          "digest": "a28d131702762ab9f214084edd6a945f7bfba5deffe7a15288b1740fda5b1b34"
+        },
+        {
+          "seed": 7141,
+          "effect": 0.125,
+          "digest": "80441ce41e2ac778addf97c4035ba0910c6df1fca0d0c6820829a22d762ade9b"
+        },
+        {
+          "seed": 7142,
+          "effect": 0.15277777777777773,
+          "digest": "a911ae074edb4c8b1fad2f4a7fd8fdb57e43d3324699fdb8b1dd9609a61540f9"
+        },
+        {
+          "seed": 7143,
+          "effect": 0.09722222222222227,
+          "digest": "339ab6592e524a67e9172ced2cf50e6b184c136cdb78b7ff598546de15afabc6"
+        },
+        {
+          "seed": 7144,
+          "effect": 0.13194444444444442,
+          "digest": "b07dc998eac35a01f85d352e89c084e1ee9d37ef3c773b0c51702efb58227a0b"
+        },
+        {
+          "seed": 7145,
+          "effect": 0.20833333333333337,
+          "digest": "d5024baf521bc50facdfcb915f1e325515aa42830db967d56cabbe493542f44d"
+        },
+        {
+          "seed": 7146,
+          "effect": 0.16666666666666663,
+          "digest": "eb0f833c20be3954a80f4446e7cb2a7647562557006013ec4b4b4c5e4276dbec"
+        },
+        {
+          "seed": 7147,
+          "effect": 0.16666666666666669,
+          "digest": "277e22036d63ab30c2d30fdfb4a45d4d9c16c38775ff5e004c160ff87d8b0b90"
+        },
+        {
+          "seed": 7148,
+          "effect": 0.1388888888888889,
+          "digest": "a9f7f615cc7b5217fac69b036cbebc3ea5a6d503f5d52b0e140b0c176080cc1f"
+        },
+        {
+          "seed": 7149,
+          "effect": 0.1527777777777778,
+          "digest": "254f27950568ee7488b951baa644f1730ef43d034a7c70c6b1672b7d78c75044"
+        },
+        {
+          "seed": 7150,
+          "effect": 0.17361111111111105,
+          "digest": "f3ef31b20ffdd25d49abc5831aab3a27e45a9d7d4d228aae15a2d40469824186"
+        },
+        {
+          "seed": 7151,
+          "effect": 0.18055555555555552,
+          "digest": "ea321153601b62502d1911293571116dcd2e11f912829c594cca4a840e1acba8"
+        },
+        {
+          "seed": 7152,
+          "effect": 0.13194444444444442,
+          "digest": "d2d02c12e3d5b5e8c4630f8b2ccb77d2d9228147dd90b1c2cc2dadecca5c3c31"
+        },
+        {
+          "seed": 7153,
+          "effect": 0.10416666666666669,
+          "digest": "6e95611fc5c3354ee05ee3ec9c9f963cae11ab97e916bb598c0b9c465c15eb5b"
+        },
+        {
+          "seed": 7154,
+          "effect": 0.16666666666666663,
+          "digest": "e5386fef235470a700b5e539c4dc8cf50b71bdf009ead80588974adee9a7165d"
+        },
+        {
+          "seed": 7155,
+          "effect": 0.1527777777777778,
+          "digest": "b8174037993d2f9457854d9437e8bc6f629b7556ff500734ca74fdee0b8cf6d1"
+        },
+        {
+          "seed": 7156,
+          "effect": 0.2152777777777778,
+          "digest": "d573e4f198576f0cc2ed25aefc0f6df3ad2145df0de24261f3f831a9d3c1ed61"
+        },
+        {
+          "seed": 7157,
+          "effect": 0.1388888888888889,
+          "digest": "fb7f92f3f6e957a6ed925a64d5f0d39f39b9452c44cb2163494835e643c8b99c"
+        },
+        {
+          "seed": 7158,
+          "effect": 0.11111111111111105,
+          "digest": "a3ae2aec512b4897be48f84d5fd0f93c03d3e91c0c08524b2507f3992233bf19"
+        },
+        {
+          "seed": 7159,
+          "effect": 0.1111111111111111,
+          "digest": "a082661edddb03013034092e9d6d85c255cf2a6408c9ff502000659216a73850"
+        },
+        {
+          "seed": 7160,
+          "effect": 0.1388888888888889,
+          "digest": "23fd3debf7168220bf3e2c516a7408ab7f8ac95e471ea8609c282d22b7726226"
+        },
+        {
+          "seed": 7161,
+          "effect": 0.17361111111111116,
+          "digest": "0008a707b62d16ccbfbf93ca22baef702e4e982767c2ede339d42dc36ea8e963"
+        },
+        {
+          "seed": 7162,
+          "effect": 0.10416666666666669,
+          "digest": "872afeaff65320bd3d89713c182285fa0374c0118157be9ddcd3de5c9af9643b"
+        },
+        {
+          "seed": 7163,
+          "effect": 0.16666666666666663,
+          "digest": "8e696d4469d6c77d65f8fdad8012cccb55a5d713910419d990af6b405d370eac"
+        }
+      ],
+      "secondary": {
+        "over_shuffled": {
+          "mean": 0.09385850694444443,
+          "percentile95": [
+            0.08582899305555555,
+            0.10188802083333333
+          ]
+        },
+        "timing": {
+          "mean": 0.3377821180555556,
+          "percentile95": [
+            0.3267144097222222,
+            0.3485243055555556
+          ]
+        },
+        "long_large": {
+          "mean": 0.3115234375,
+          "percentile95": [
+            0.2919921875,
+            0.3313802083333333
+          ]
+        },
+        "oracle_room": {
+          "mean": 0.04698350694444445,
+          "percentile95": [
+            0.042860243055555566,
+            0.05099826388888889
+          ]
+        },
+        "learned_routing": {
+          "mean": 0.41015625,
+          "percentile95": [
+            0.3985460069444444,
+            0.4219835069444444
+          ]
+        }
+      }
+    },
+    "EXP-013": {
+      "description": "Objective selection with inherited experience minus fresh initialization on six globally held-out pairs after a hidden law shift.",
+      "caveat": "Full replacement matches ages across selectors. Learning alone retains older agents. Forced prompts match exposure, while computation and ancestry can differ.",
+      "n": 64,
+      "effect": -0.010416666666666666,
+      "median": 0.0,
+      "sd": 0.07245460173218339,
+      "percentile95": [
+        -0.028645833333333332,
+        0.007486979166666664
+      ],
+      "wins": 18,
+      "ties": 21,
+      "means": {
+        "stationary_learning_held_out": 0.109375,
+        "stationary_learning_seen": 0.7819010416666666,
+        "stationary_learning_delayed_seen": 0.7805989583333334,
+        "stationary_learning_pre_seen": 0.7795138888888888,
+        "stationary_learning_diversity": 0.6875,
+        "stationary_learning_transfers": 0,
+        "stationary_learning_steps": 1002.875,
+        "shifted_learning_held_out": 0.1494140625,
+        "shifted_learning_seen": 0.03200954861111111,
+        "shifted_learning_delayed_seen": 0.033203125,
+        "shifted_learning_pre_seen": 0.027777777777777776,
+        "shifted_learning_diversity": 0.6875,
+        "shifted_learning_transfers": 0,
+        "shifted_learning_steps": 1007.953125,
+        "stationary_random_off_held_out": 0.1201171875,
+        "stationary_random_off_seen": 0.6583116319444444,
+        "stationary_random_off_delayed_seen": 0.6585286458333334,
+        "stationary_random_off_pre_seen": 0.12999131944444445,
+        "stationary_random_off_diversity": 0.576171875,
+        "stationary_random_off_transfers": 0,
+        "stationary_random_off_steps": 945.390625,
+        "shifted_random_off_held_out": 0.11881510416666667,
+        "shifted_random_off_seen": 0.6555989583333334,
+        "shifted_random_off_delayed_seen": 0.6513671875,
+        "shifted_random_off_pre_seen": 0.1310763888888889,
+        "shifted_random_off_diversity": 0.576171875,
+        "shifted_random_off_transfers": 0,
+        "shifted_random_off_steps": 945.390625,
+        "stationary_random_on_held_out": 0.12272135416666667,
+        "stationary_random_on_seen": 0.6583116319444444,
+        "stationary_random_on_delayed_seen": 0.6585286458333334,
+        "stationary_random_on_pre_seen": 0.5436197916666666,
+        "stationary_random_on_diversity": 0.576171875,
+        "stationary_random_on_transfers": 13.046875,
+        "stationary_random_on_steps": 943.3125,
+        "shifted_random_on_held_out": 0.125,
+        "shifted_random_on_seen": 0.24793836805555555,
+        "shifted_random_on_delayed_seen": 0.23828125,
+        "shifted_random_on_pre_seen": 0.07042100694444445,
+        "shifted_random_on_diversity": 0.576171875,
+        "shifted_random_on_transfers": 13.046875,
+        "shifted_random_on_steps": 945.0625,
+        "stationary_objective_off_held_out": 0.17024739583333334,
+        "stationary_objective_off_seen": 0.6553819444444444,
+        "stationary_objective_off_delayed_seen": 0.658203125,
+        "stationary_objective_off_pre_seen": 0.17881944444444445,
+        "stationary_objective_off_diversity": 0.486328125,
+        "stationary_objective_off_transfers": 0,
+        "stationary_objective_off_steps": 923.484375,
+        "shifted_objective_off_held_out": 0.126953125,
+        "shifted_objective_off_seen": 0.6552734375,
+        "shifted_objective_off_delayed_seen": 0.6536458333333334,
+        "shifted_objective_off_pre_seen": 0.13172743055555555,
+        "shifted_objective_off_diversity": 0.486328125,
+        "shifted_objective_off_transfers": 0,
+        "shifted_objective_off_steps": 923.484375,
+        "stationary_objective_on_held_out": 0.14518229166666666,
+        "stationary_objective_on_seen": 0.8384331597222222,
+        "stationary_objective_on_delayed_seen": 0.8421223958333334,
+        "stationary_objective_on_pre_seen": 0.7518446180555556,
+        "stationary_objective_on_diversity": 0.4140625,
+        "stationary_objective_on_transfers": 15.640625,
+        "stationary_objective_on_steps": 1027.84375,
+        "shifted_objective_on_held_out": 0.11653645833333333,
+        "shifted_objective_on_seen": 0.1753472222222222,
+        "shifted_objective_on_delayed_seen": 0.17317708333333334,
+        "shifted_objective_on_pre_seen": 0.034830729166666664,
+        "shifted_objective_on_diversity": 0.4140625,
+        "shifted_objective_on_transfers": 15.640625,
+        "shifted_objective_on_steps": 1032.21875,
+        "stationary_niche_off_held_out": 0.11881510416666667,
+        "stationary_niche_off_seen": 0.5748697916666666,
+        "stationary_niche_off_delayed_seen": 0.576171875,
+        "stationary_niche_off_pre_seen": 0.12261284722222222,
+        "stationary_niche_off_diversity": 0.68798828125,
+        "stationary_niche_off_transfers": 0,
+        "stationary_niche_off_steps": 923.25,
+        "shifted_niche_off_held_out": 0.1201171875,
+        "shifted_niche_off_seen": 0.5810546875,
+        "shifted_niche_off_delayed_seen": 0.5794270833333334,
+        "shifted_niche_off_pre_seen": 0.12901475694444445,
+        "shifted_niche_off_diversity": 0.68798828125,
+        "shifted_niche_off_transfers": 0,
+        "shifted_niche_off_steps": 923.25,
+        "stationary_niche_on_held_out": 0.11360677083333333,
+        "stationary_niche_on_seen": 0.607421875,
+        "stationary_niche_on_delayed_seen": 0.6022135416666666,
+        "stationary_niche_on_pre_seen": 0.5031467013888888,
+        "stationary_niche_on_diversity": 0.68017578125,
+        "stationary_niche_on_transfers": 10.21875,
+        "stationary_niche_on_steps": 926.015625,
+        "shifted_niche_on_held_out": 0.12239583333333333,
+        "shifted_niche_on_seen": 0.2119140625,
+        "shifted_niche_on_delayed_seen": 0.2138671875,
+        "shifted_niche_on_pre_seen": 0.072265625,
+        "shifted_niche_on_diversity": 0.68017578125,
+        "shifted_niche_on_transfers": 10.21875,
+        "shifted_niche_on_steps": 928.359375,
+        "stationary_last_copy_transfers": 3.90625,
+        "stationary_last_copy_held_out": 0.0016276041666666663,
+        "stationary_last_copy_delayed_seen": 0.0,
+        "stationary_last_copy_pre_seen": 0.3665364583333333,
+        "stationary_objective_minus_random_off_held_out": 0.050130208333333336,
+        "stationary_objective_minus_random_on_held_out": 0.0224609375,
+        "stationary_inheritance_held_out": -0.025065104166666668,
+        "stationary_objective_minus_random_off_delayed_seen": -0.00032552083333333565,
+        "stationary_objective_minus_random_on_delayed_seen": 0.18359375,
+        "stationary_inheritance_delayed_seen": 0.18391927083333334,
+        "stationary_objective_minus_random_off_diversity": -0.08984375,
+        "stationary_objective_minus_random_on_diversity": -0.162109375,
+        "stationary_inheritance_diversity": -0.072265625,
+        "shifted_last_copy_transfers": 3.90625,
+        "shifted_last_copy_held_out": -0.006835937500000001,
+        "shifted_last_copy_delayed_seen": -0.16666666666666666,
+        "shifted_last_copy_pre_seen": -0.0634765625,
+        "shifted_objective_minus_random_off_held_out": 0.008138020833333334,
+        "shifted_objective_minus_random_on_held_out": -0.008463541666666666,
+        "shifted_inheritance_held_out": -0.010416666666666666,
+        "shifted_objective_minus_random_off_delayed_seen": 0.0022786458333333287,
+        "shifted_objective_minus_random_on_delayed_seen": -0.06510416666666667,
+        "shifted_inheritance_delayed_seen": -0.48046875,
+        "shifted_objective_minus_random_off_diversity": -0.08984375,
+        "shifted_objective_minus_random_on_diversity": -0.162109375,
+        "shifted_inheritance_diversity": -0.072265625,
+        "effect": -0.010416666666666666
+      },
+      "by_seed": [
+        {
+          "seed": 7100,
+          "effect": 0.0,
+          "digest": "cf35e1981e8b439b028b4f7b788565240be429a1df18e4e9d5d80681ef051902"
+        },
+        {
+          "seed": 7101,
+          "effect": 0.0,
+          "digest": "cee224b66b1c63f11d46f1333ee09a856ecbae07e2f8fcf345bf152d72ed025e"
+        },
+        {
+          "seed": 7102,
+          "effect": 0.0,
+          "digest": "12ecbd81403badb7f31144d5c6664a938f934b24df5a4549f6c2704e4df1b61a"
+        },
+        {
+          "seed": 7103,
+          "effect": -0.062499999999999986,
+          "digest": "5d36e579731728a1647522e134408eb8aa9b27e87ab7b4a5568dcb3c0756c4bc"
+        },
+        {
+          "seed": 7104,
+          "effect": 0.125,
+          "digest": "b5aa4ea91585b0f616bc46a89e102df408eca59f0f98386ec38ef0a04483d4d0"
+        },
+        {
+          "seed": 7105,
+          "effect": -0.10416666666666666,
+          "digest": "43642a11b9ae8b9d3f8684b1da00a7af7845e89c07a79b83de463eab6f40fa03"
+        },
+        {
+          "seed": 7106,
+          "effect": 0.0,
+          "digest": "70d4521081db18c15dc1f36fb14062c5157631cb224545eb9a22d268bd09f2b6"
+        },
+        {
+          "seed": 7107,
+          "effect": -0.04166666666666667,
+          "digest": "c12c2d8c431f494ec2cccaf88622540d2ef2f8b49df97dcbb9268e54152c277e"
+        },
+        {
+          "seed": 7108,
+          "effect": 0.0,
+          "digest": "007e99a25dcbe44b9430702e07dd4556f1111d3d240aa4a3f79efd4ebd8b1a81"
+        },
+        {
+          "seed": 7109,
+          "effect": -0.02083333333333333,
+          "digest": "76ea3231b9d1479d7511bdc238932113f522b8179226e1bca7559ce440ae1c13"
+        },
+        {
+          "seed": 7110,
+          "effect": 0.0,
+          "digest": "9d900b063b019ade6dabb72d482dd07796919a5382a1d65c6ceff7435f2954a6"
+        },
+        {
+          "seed": 7111,
+          "effect": 0.0625,
+          "digest": "3e0e3b84625b3cf738744e22ba213cacda212709b27dfc2715bb49710c8ae733"
+        },
+        {
+          "seed": 7112,
+          "effect": 0.02083333333333333,
+          "digest": "1f185019049b2bf742193509ddf938ceb1d28097d15d6f01487be50b5a5b09e9"
+        },
+        {
+          "seed": 7113,
+          "effect": 0.08333333333333333,
+          "digest": "52064ffe6d900a475c4bed3ff2789f715395dbb5d74aaca34242f71c67d50124"
+        },
+        {
+          "seed": 7114,
+          "effect": 0.08333333333333333,
+          "digest": "706cfcbf882ee4e365fc5961d58174d97517f0d3fdbfa8dbf32de86a36d7c7f4"
+        },
+        {
+          "seed": 7115,
+          "effect": -0.14583333333333331,
+          "digest": "3606f89926327e94cf7bd6fcb2f88fc2bb72a03f78e2f35176906a17f11a5f0b"
+        },
+        {
+          "seed": 7116,
+          "effect": 0.041666666666666685,
+          "digest": "a6f6c82c4762656970f7ad0be494f65e4eb69621bad4d42a51e224b8562dc135"
+        },
+        {
+          "seed": 7117,
+          "effect": -0.04166666666666667,
+          "digest": "6975b9975016b2166201973a5c41fb82ee5176734a36660fabe0f92f012a88c9"
+        },
+        {
+          "seed": 7118,
+          "effect": -0.0625,
+          "digest": "60be534dc8f027f7192c6334dddacd6beabd0f629d89dbb9de28bbe181870bdc"
+        },
+        {
+          "seed": 7119,
+          "effect": 0.0,
+          "digest": "8f9fbe8c2bcdd83b2ac0f9fa4dcbbf73d9986caafd217ff4bd1df869e83f5653"
+        },
+        {
+          "seed": 7120,
+          "effect": 0.0,
+          "digest": "1286817723aef8e2204d434bb8586ba992fac1b74f3a4a4f7d46c2589d852c6d"
+        },
+        {
+          "seed": 7121,
+          "effect": -0.04166666666666667,
+          "digest": "efd3f21b2f11ea0968c5ae33ef990cdeb45a65c92f39ef209393e615ed2b8484"
+        },
+        {
+          "seed": 7122,
+          "effect": 0.08333333333333333,
+          "digest": "41b07b9483ec4de41f7294ec79adece12eed1a3373c84c34c3904fc51d553171"
+        },
+        {
+          "seed": 7123,
+          "effect": 0.041666666666666664,
+          "digest": "1a29f0d8ead935a944abbe7f2f358b5459785b97347bdf34a64c5c35f2e6e1d1"
+        },
+        {
+          "seed": 7124,
+          "effect": -0.04166666666666666,
+          "digest": "2ab36dc44cfe92c92f1a2118b05f44d09715e972d900676aa7390ccb8db57f5a"
+        },
+        {
+          "seed": 7125,
+          "effect": -0.1875,
+          "digest": "1bf7b0a214b9e8e0f38761c680e9a6a39754a0e89a2caa798db21f9053048ad2"
+        },
+        {
+          "seed": 7126,
+          "effect": -0.04166666666666667,
+          "digest": "57d4fe7a7f5900a7ae0bea9aa200ea7327a66bd2e74711ca559d51e6e89198e5"
+        },
+        {
+          "seed": 7127,
+          "effect": 0.020833333333333336,
+          "digest": "4efebaee696edbde800533338e0053ed68ee8a9418f5cd8e5bfc90a2e65bd481"
+        },
+        {
+          "seed": 7128,
+          "effect": 0.0625,
+          "digest": "843426468938d3d3b1eb0453a1b209735044ab4a9535e1f7362162bcfbffb07c"
+        },
+        {
+          "seed": 7129,
+          "effect": 0.08333333333333334,
+          "digest": "d1e9462030f8564a4e5289b31c1c33700a35b3d4f69eebdb53ef02ecd7ee218d"
+        },
+        {
+          "seed": 7130,
+          "effect": 0.16666666666666669,
+          "digest": "43d83d23008e1602db0b486fa6a8a83514e2b1959de249abc61644c2ac8f2ec4"
+        },
+        {
+          "seed": 7131,
+          "effect": 0.0,
+          "digest": "72ef36c98a9887028c55cac59bdce8ca9fb74351baa159a6edc9393598e68e92"
+        },
+        {
+          "seed": 7132,
+          "effect": 0.0,
+          "digest": "a82c98b6a47a8caa1e3007eed5c9e0fa092501b55a7b570df3695e41b3065242"
+        },
+        {
+          "seed": 7133,
+          "effect": -0.10416666666666667,
+          "digest": "662d81d3ed1fc5a2019e488a4ae3737cbb9bec5bf9e30909eb5ed680539a98af"
+        },
+        {
+          "seed": 7134,
+          "effect": 0.0,
+          "digest": "e6d66eb5d6692cce59895864927d8ee6baebec4a342a64337b9ad1f9ff9023bc"
+        },
+        {
+          "seed": 7135,
+          "effect": -0.020833333333333332,
+          "digest": "ccdb7ede9b86878662e31f210c1f6cb4601140089a005a88f997cbc441b7ed75"
+        },
+        {
+          "seed": 7136,
+          "effect": -0.08333333333333334,
+          "digest": "ead353665a4cf2e056e84dfd6752b18df51866f7758f203d6e42e0f442502003"
+        },
+        {
+          "seed": 7137,
+          "effect": 0.0,
+          "digest": "c3134db9bdcd6d465c971f1a073fa756dd66a5cf7fe85d0246fd2db1e258f0e2"
+        },
+        {
+          "seed": 7138,
+          "effect": 0.020833333333333343,
+          "digest": "8f5efaa4c73f7f4ad2c446b24b7a8e536f643c4dbaaaf0a468274cc03e4931ec"
+        },
+        {
+          "seed": 7139,
+          "effect": -0.14583333333333334,
+          "digest": "23bdf2808a7221d69e965b61fd4fe5e495596c68b6e355ac7af39916304dd294"
+        },
+        {
+          "seed": 7140,
+          "effect": -0.08333333333333333,
+          "digest": "5d8655adbc017332463583d974036d526d7a43da26a382b17fecfd9a61220632"
+        },
+        {
+          "seed": 7141,
+          "effect": -0.041666666666666664,
+          "digest": "2a1adb9c4f618443f6c1cd284d51812a80c94a01c83fa0eef649380b55f9b204"
+        },
+        {
+          "seed": 7142,
+          "effect": 0.0,
+          "digest": "954a21d3bbe0170613ebbf2faf82ffe1895652da051becd188545d43bf8636bc"
+        },
+        {
+          "seed": 7143,
+          "effect": 0.0,
+          "digest": "ac8927d2e4c46a6124616e8b63c1b5f4c66f9ffd9d5e9f2acbc28db3a33b6dc1"
+        },
+        {
+          "seed": 7144,
+          "effect": -0.1875,
+          "digest": "370de213a788d8b7b4c606c960622791c381f7a71c6e055812b60fe71e0ffc45"
+        },
+        {
+          "seed": 7145,
+          "effect": 0.0625,
+          "digest": "12ea53ec846ebaf5918a14aab4bfc80483676bfe1d4a933c7c768d02267442f1"
+        },
+        {
+          "seed": 7146,
+          "effect": -0.08333333333333334,
+          "digest": "ee9f8db3573f2b5a5a92f13c1e3bcd6df9bcea97b99725485f1f01128e9b2489"
+        },
+        {
+          "seed": 7147,
+          "effect": -0.08333333333333334,
+          "digest": "c0ef2bbf818a982b8e6ab9a992c7313cbe2baf326bc925d421e95eacadd862e4"
+        },
+        {
+          "seed": 7148,
+          "effect": 0.0,
+          "digest": "678b63e5edf81d05588f31f5b8637a5c30489bc8761707d578622135f5a40652"
+        },
+        {
+          "seed": 7149,
+          "effect": -0.14583333333333334,
+          "digest": "adfcb7e40e8109fca3b62890b890f1d947f834d14f0a8fbf4468cbed6c4f41d5"
+        },
+        {
+          "seed": 7150,
+          "effect": 0.0,
+          "digest": "f2ff08c42669a7c7902bf94a6b819e48cd8bdc36d45fbefbe8fe1fea277a2258"
+        },
+        {
+          "seed": 7151,
+          "effect": 0.0,
+          "digest": "1aa93062ee061792e4e0cd54aa19bef5afa27cb61b28b1263a6bde89af1e3295"
+        },
+        {
+          "seed": 7152,
+          "effect": -0.020833333333333315,
+          "digest": "ef4f28b04734fa3da8cb1c787d4661079262e3fde898573306025079edae7907"
+        },
+        {
+          "seed": 7153,
+          "effect": 0.14583333333333331,
+          "digest": "e280c688df6f51894f0f2ee5eb3cd68a83bf586caea6bc146d93cfa00c12f6c7"
+        },
+        {
+          "seed": 7154,
+          "effect": 0.0,
+          "digest": "7ba6b4ea619efa0bac5c5d8da1abe94b9019aea7fa46c87da11feebc504468be"
+        },
+        {
+          "seed": 7155,
+          "effect": 0.12499999999999999,
+          "digest": "66f9d01aac44ecaa07464f3e930c777b9ec37703ef7d2ecf7e7dcc4a1bd1acfa"
+        },
+        {
+          "seed": 7156,
+          "effect": 0.02083333333333333,
+          "digest": "d3abd487f2e775de8079fb4bb232bef29eba0f660113c02915bf9f13fccfb7a7"
+        },
+        {
+          "seed": 7157,
+          "effect": -0.04166666666666667,
+          "digest": "a36cd9d5d0d509894019533dc95cb65ae42ab594bd912183118c99073c461078"
+        },
+        {
+          "seed": 7158,
+          "effect": 0.0,
+          "digest": "10b6a7bdaaea48cf530432effac1e6f431f24457cbffa83892dc6033b2d776ff"
+        },
+        {
+          "seed": 7159,
+          "effect": 0.0,
+          "digest": "0e1104b8d2e9516de9e77096205d09b994b28ac491c0775e8fbcf079c18d4e10"
+        },
+        {
+          "seed": 7160,
+          "effect": -0.020833333333333343,
+          "digest": "a5542dc9fa56479ec9e20a0eda2608ba62657bf558e3115444c889b6a0e4c80c"
+        },
+        {
+          "seed": 7161,
+          "effect": 0.020833333333333343,
+          "digest": "c1da68ed564e538b3bf88e59b6f7f478f9df035735caff63d5e443472609a18a"
+        },
+        {
+          "seed": 7162,
+          "effect": 0.0,
+          "digest": "552b854e5cc7258c3ce92336ca146c028a2b2ed6613fcd484b289d32ac8828f1"
+        },
+        {
+          "seed": 7163,
+          "effect": -0.08333333333333334,
+          "digest": "ad4776122839c411282097f81bf1478523bdd333bfa629cfdedb1a75b71d4855"
+        }
+      ],
+      "secondary": {
+        "stationary_last_copy_held_out": {
+          "mean": 0.0016276041666666663,
+          "percentile95": [
+            -0.004882812500000001,
+            0.008463541666666666
+          ]
+        },
+        "stationary_last_copy_delayed_seen": {
+          "mean": 0.0,
+          "percentile95": [
+            0.0,
+            0.0
+          ]
+        },
+        "stationary_last_copy_pre_seen": {
+          "mean": 0.3665364583333333,
+          "percentile95": [
+            0.3187934027777778,
+            0.4118923611111111
+          ]
+        },
+        "stationary_objective_minus_random_off_held_out": {
+          "mean": 0.050130208333333336,
+          "percentile95": [
+            0.0322265625,
+            0.068359375
+          ]
+        },
+        "stationary_objective_minus_random_on_held_out": {
+          "mean": 0.0224609375,
+          "percentile95": [
+            0.0039062499999999987,
+            0.04134114583333333
+          ]
+        },
+        "stationary_inheritance_held_out": {
+          "mean": -0.025065104166666668,
+          "percentile95": [
+            -0.041341145833333336,
+            -0.009765625000000003
+          ]
+        },
+        "stationary_objective_minus_random_off_delayed_seen": {
+          "mean": -0.00032552083333333565,
+          "percentile95": [
+            -0.060221354166666664,
+            0.06119791666666666
+          ]
+        },
+        "stationary_objective_minus_random_on_delayed_seen": {
+          "mean": 0.18359375,
+          "percentile95": [
+            0.13802083333333334,
+            0.23079427083333334
+          ]
+        },
+        "stationary_inheritance_delayed_seen": {
+          "mean": 0.18391927083333334,
+          "percentile95": [
+            0.13411458333333334,
+            0.23697916666666669
+          ]
+        },
+        "stationary_objective_minus_random_off_diversity": {
+          "mean": -0.08984375,
+          "percentile95": [
+            -0.1376953125,
+            -0.04443359375
+          ]
+        },
+        "stationary_objective_minus_random_on_diversity": {
+          "mean": -0.162109375,
+          "percentile95": [
+            -0.20947265625,
+            -0.11474609375
+          ]
+        },
+        "stationary_inheritance_diversity": {
+          "mean": -0.072265625,
+          "percentile95": [
+            -0.12109375,
+            -0.0244140625
+          ]
+        },
+        "shifted_last_copy_held_out": {
+          "mean": -0.006835937500000001,
+          "percentile95": [
+            -0.014322916666666668,
+            0.0006510416666666654
+          ]
+        },
+        "shifted_last_copy_delayed_seen": {
+          "mean": -0.16666666666666666,
+          "percentile95": [
+            -0.21126302083333331,
+            -0.12369791666666667
+          ]
+        },
+        "shifted_last_copy_pre_seen": {
+          "mean": -0.0634765625,
+          "percentile95": [
+            -0.08506944444444445,
+            -0.0439453125
+          ]
+        },
+        "shifted_objective_minus_random_off_held_out": {
+          "mean": 0.008138020833333334,
+          "percentile95": [
+            -0.009440104166666666,
+            0.025716145833333332
+          ]
+        },
+        "shifted_objective_minus_random_on_held_out": {
+          "mean": -0.008463541666666666,
+          "percentile95": [
+            -0.028645833333333332,
+            0.013020833333333332
+          ]
+        },
+        "shifted_inheritance_held_out": {
+          "mean": -0.010416666666666666,
+          "percentile95": [
+            -0.028645833333333332,
+            0.007486979166666664
+          ]
+        },
+        "shifted_objective_minus_random_off_delayed_seen": {
+          "mean": 0.0022786458333333287,
+          "percentile95": [
+            -0.06119791666666667,
+            0.0673828125
+          ]
+        },
+        "shifted_objective_minus_random_on_delayed_seen": {
+          "mean": -0.06510416666666667,
+          "percentile95": [
+            -0.09733072916666667,
+            -0.03287760416666667
+          ]
+        },
+        "shifted_inheritance_delayed_seen": {
+          "mean": -0.48046875,
+          "percentile95": [
+            -0.546875,
+            -0.4140625
+          ]
+        },
+        "shifted_objective_minus_random_off_diversity": {
+          "mean": -0.08984375,
+          "percentile95": [
+            -0.1376953125,
+            -0.04443359375
+          ]
+        },
+        "shifted_objective_minus_random_on_diversity": {
+          "mean": -0.162109375,
+          "percentile95": [
+            -0.20947265625,
+            -0.11474609375
+          ]
+        },
+        "shifted_inheritance_diversity": {
+          "mean": -0.072265625,
+          "percentile95": [
+            -0.12109375,
+            -0.0244140625
+          ]
+        }
+      }
+    }
+  }
+}

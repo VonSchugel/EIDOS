@@ -1,0 +1,66 @@
+{
+  "seed": 640,
+  "worlds": [
+    {
+      "id": "Origin",
+      "kind": "algebraic",
+      "size": 8,
+      "rules": [
+        [1, 5, 6],
+        [2, 0, 3],
+        [3, 5, 5],
+        [4, 1, 1],
+        [5, 0, 7],
+        [6, 7, 0],
+        [7, 3, 2],
+        [0, 4, 4]
+      ],
+      "entities": [
+        "table"
+      ],
+      "policy": "survey",
+      "energy": 160,
+      "recharge": 1
+    },
+    {
+      "id": "Mirror",
+      "kind": "algebraic",
+      "size": 8,
+      "rules": [
+        [1, 5, 6],
+        [2, 0, 3],
+        [3, 5, 5],
+        [4, 1, 1],
+        [5, 0, 7],
+        [6, 7, 0],
+        [7, 3, 2],
+        [0, 4, 4]
+      ],
+      "entities": [
+        "table"
+      ],
+      "policy": "survey",
+      "energy": 160,
+      "recharge": 1,
+      "period": 3,
+      "labels": [
+        4,
+        7,
+        6,
+        0,
+        3,
+        1,
+        5,
+        2
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "source": "Origin",
+      "target": "Mirror",
+      "kind": "alignment",
+      "period": 6
+    }
+  ]
+}

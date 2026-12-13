@@ -1,0 +1,6 @@
+[
+  {"op":"isolate","world":"Atlas"},
+  {"op":"isolate","world":"Relay"},
+  {"op":"isolate","world":"Weave"},
+  {"op":"isolate","world":"Gate"}
+]
